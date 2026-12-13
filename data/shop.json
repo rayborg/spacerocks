@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:08:05Z",
+  "generated_at": "2026-12-13T08:11:57Z",
   "highlights": {
     "criteria": {
       "highlight_limit": 6,
@@ -60,7 +60,7 @@
       ],
       "listed_at": "2026-06-27",
       "metbull_lookup": {
-        "cached_at": "2026-12-12T04:08:04Z",
+        "cached_at": "2026-12-13T08:11:57Z",
         "enabled": true,
         "status": "error"
       },
@@ -96,7 +96,7 @@
       ],
       "listed_at": "2026-06-27",
       "metbull_lookup": {
-        "cached_at": "2026-12-12T04:08:04Z",
+        "cached_at": "2026-12-13T08:11:57Z",
         "enabled": true,
         "status": "error"
       },
